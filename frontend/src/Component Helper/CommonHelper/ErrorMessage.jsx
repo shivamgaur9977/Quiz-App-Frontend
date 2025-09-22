@@ -1,0 +1,11 @@
+import { useEffect } from "react"
+
+export default function ErrorMessage({message}) {
+
+
+    return (
+        <div className="alert alert-danger" role="alert">
+            {String(message)}
+        </div>
+    )
+}

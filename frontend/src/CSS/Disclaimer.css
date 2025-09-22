@@ -1,0 +1,164 @@
+.dislaimer-container {
+    background: white;
+    width: 100%;
+    max-width: 600px;
+    height: 90vh;
+    border-radius: 20px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    position: relative;
+}
+
+.dislaimer-header {
+    background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+    color: white;
+    padding: 25px;
+    text-align: center;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+.dislaimer-header h1 {
+    font-size: 24px;
+    font-weight: 600;
+    margin-bottom: 5px;
+}
+
+.dislaimer-header p {
+    opacity: 0.9;
+    font-size: 14px;
+}
+
+.content-area {
+    flex: 1;
+    overflow-y: auto;
+    padding: 30px;
+    line-height: 1.7;
+    color: #333;
+    margin-bottom: 100px;
+}
+
+.content-area::-webkit-scrollbar {
+    width: 8px;
+}
+
+.content-area::-webkit-scrollbar-track {
+    background: #f1f1f1;
+    border-radius: 10px;
+}
+
+.content-area::-webkit-scrollbar-thumb {
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    border-radius: 10px;
+}
+
+.content-area h2 {
+    color: #4facfe;
+    margin-bottom: 15px;
+    margin-top: 25px;
+    font-size: 18px;
+}
+
+.content-area h2:first-child {
+    margin-top: 0;
+}
+
+.content-area p {
+    margin-bottom: 15px;
+    text-align: justify;
+}
+
+.content-area ul {
+    margin-left: 20px;
+    margin-bottom: 15px;
+}
+
+.content-area li {
+    margin-bottom: 8px;
+}
+
+.fixed-bottom {
+    background: white;
+    padding: 25px 30px;
+    border-top: 1px solid #eee;
+    box-shadow: 0 -4px 20px rgba(0, 0, 0, 0.05);
+}
+
+.checkbox-dislaimer-container {
+    display: flex;
+    align-items: flex-start;
+    margin-bottom: 20px;
+    cursor: pointer;
+}
+
+.checkbox-dislaimer-container input[type="checkbox"] {
+    width: 20px;
+    height: 20px;
+    margin-right: 12px;
+    margin-top: 2px;
+    accent-color: #4facfe;
+    cursor: pointer;
+}
+
+.checkbox-container {
+    display: flex;
+    gap: 10px;
+}
+
+.checkbox-container label {
+    flex: 1;
+    font-size: 14px;
+    color: #666;
+    cursor: pointer;
+    margin-top:8px;
+    line-height: 1.5;
+}
+
+.next-btn {
+    width: 100%;
+    background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+    color: white;
+    border: none;
+    padding: 15px;
+    border-radius: 12px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    opacity: 0.5;
+    pointer-events: none;
+}
+
+.next-btn.enabled {
+    opacity: 1;
+    pointer-events: auto;
+}
+
+.next-btn.enabled:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 25px rgba(79, 172, 254, 0.4);
+}
+
+.next-btn.enabled:active {
+    transform: translateY(0);
+}
+
+@media (max-width: 480px) {
+    .disclaimer-container {
+        height: 95vh;
+        border-radius: 15px;
+    }
+
+    .dislaimer-header {
+        padding: 20px;
+    }
+
+    .content-area {
+        padding: 20px;
+    }
+
+    .fixed-bottom {
+        padding: 20px;
+    }
+}

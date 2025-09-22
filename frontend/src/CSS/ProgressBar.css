@@ -1,0 +1,103 @@
+.page {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #fbfdff;
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+}
+
+/* reuse same card/button styles (or copy from previous CSS) */
+.card {
+    width: 340px;
+    padding: 20px;
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 6px 18px rgba(11, 22, 39, 0.06);
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.card label {
+    display: flex;
+    flex-direction: column;
+    font-size: 13px;
+}
+
+.card input {
+    margin-top: 6px;
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid #e0e6eb;
+}
+
+.btn {
+    margin-top: 6px;
+    padding: 10px;
+    border-radius: 8px;
+    border: none;
+    background: #0b79f0;
+    color: white;
+    font-weight: 600;
+}
+
+/* topbar container (hidden by default) */
+.topbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 3px;
+    /* thin */
+    overflow: hidden;
+    pointer-events: none;
+    opacity: 0;
+    transition: opacity 200ms ease;
+    z-index: 9999;
+}
+
+/* show when loading */
+.topbar.visible {
+    opacity: 1;
+}
+
+/* animated indeterminate bar */
+.bar {
+    position: absolute;
+    top: 0;
+    left: -40%;
+    height: 100%;
+    width: 40%;
+    background: linear-gradient(90deg, #4fc3f7, #0288d1);
+    animation: slide 1s cubic-bezier(.2, .8, .2, 1) infinite;
+}
+
+/* optional secondary moving part for nicer effect */
+.bar::after {
+    content: "";
+    position: absolute;
+    right: -30%;
+    top: 0;
+    width: 30%;
+    height: 100%;
+    background: linear-gradient(90deg, rgba(255, 255, 255, 0.15), rgba(255, 255, 255, 0));
+    transform: skewX(-20deg);
+}
+
+@keyframes slide {
+    0% {
+        left: -40%;
+        width: 40%;
+    }
+
+    50% {
+        left: 35%;
+        width: 55%;
+    }
+
+    100% {
+        left: 100%;
+        width: 40%;
+    }
+}

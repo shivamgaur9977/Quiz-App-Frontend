@@ -1,0 +1,22 @@
+.btn-back-for-all-pages {
+    background: #e2e8f0;
+    color: #4a5568;
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    border: none;
+    transition: all 0.3s ease;
+
+    i {
+        margin: 0px !important;
+    }
+}
+
+.btn-back-for-all-pages:hover {
+    transform: translateY(-4px);
+    transition: all 0.3s ease;
+    /* 10px upar shift hoga */
+}
